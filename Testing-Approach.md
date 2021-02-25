@@ -2,7 +2,7 @@
 
 # Overarching strategy
 
-To minimise time waste and maximise testing efficiency, all tested scenarios, excluding 'free range' exploratory testing, should be automated. Testing should be done shallow and wide initially, and then expanded in depth once the first set of issues has been resolved. 
+To minimise time waste and maximise testing efficiency, widely used test scenarios and areas with big risks, excluding 'free range' exploratory testing, should be automated. Determining areas of automation are up to the professional judgment of the team. Testing should be done shallow and wide initially, and then expanded in depth once the first set of issues has been resolved. Preference should be given to unit tests over UI automation.
 
 # Types of testing & tooling
 ## Functional & usability testing
